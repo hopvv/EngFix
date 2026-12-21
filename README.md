@@ -81,3 +81,7 @@ Khi icon không hiện trong một app nào đó, bật log chẩn đoán (chỉ
 defaults write local.engfix.app debug -bool true
 /usr/bin/log stream --predicate 'subsystem == "local.engfix.app"'
 ```
+
+## Giấy phép
+
+[MIT](LICENSE)
