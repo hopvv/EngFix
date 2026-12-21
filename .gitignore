@@ -1,0 +1,10 @@
+.build/
+build/
+.swiftpm/
+.DS_Store
+xcuserdata/
+.env*
+*.p12
+*.p8
+*.pem
+*.key
